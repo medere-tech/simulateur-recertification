@@ -172,7 +172,7 @@ function Ecran7({
   const benefits = [
     `Votre diagnostic détaillé par ${dimensionLabel.toLowerCase()} avec les actions à réaliser`,
     `Les formations Médéré éligibles à votre certification (${dimensionLabelPlural} 1 & 2)`,
-    "Un calendrier recommandé avant la fermeture du financement ANDPC",
+    "Un calendrier recommandé avant l'épuisement des budgets ANDPC de l'année",
     "Les prochaines dates de sessions disponibles",
   ];
 
@@ -288,7 +288,7 @@ function Ecran8({
             Un rapport PDF personnalisé avec votre diagnostic complet, les formations
             recommandées pour votre certification{" "}
             <span className="font-semibold text-[#302D2D]">{profConfig.label.toLowerCase()}</span>,
-            et un calendrier d&apos;actions avant la fermeture du financement ANDPC.
+            et un calendrier d&apos;actions avant l&apos;épuisement des budgets ANDPC de l&apos;année.
           </p>
         </div>
 

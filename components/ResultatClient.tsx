@@ -227,10 +227,11 @@ export default function ResultatClient() {
                 aria-hidden="true"
               />
               <strong className="font-semibold">
-                2026 est probablement la dernière année
+                Les budgets ANDPC sont limités chaque année.
               </strong>{" "}
-              où vos formations sont prises en charge sans avance de frais via
-              l&apos;ANDPC. En 2025, les budgets ont été épuisés dès septembre.
+              Une fois épuisés, vos formations ne sont plus prises en charge sans
+              avance de frais. Plus vous anticipez, plus vous avez de choix de
+              sessions.
             </p>
           </div>
 
