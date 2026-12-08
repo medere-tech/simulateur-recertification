@@ -219,8 +219,8 @@ function UrgenceBox() {
             L&apos;obligation est en vigueur depuis le 1er&nbsp;janvier&nbsp;2023.
           </p>
           <p className="mt-1">
-            2026 est probablement la dernière année de financement ANDPC sans avance
-            de frais. En 2025, les budgets ont été épuisés dès septembre.
+            Les budgets ANDPC sont attribués chaque année et sont limités : une fois
+            épuisés, les formations ne sont plus prises en charge sans avance de frais.
           </p>
         </div>
       </div>

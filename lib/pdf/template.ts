@@ -792,7 +792,7 @@ export function getReportHTML(data: ReportData): string {
 
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
-<!-- PAGE 5 - POURQUOI AGIR EN 2026                                    -->
+<!-- PAGE 5 - POURQUOI AGIR MAINTENANT                                 -->
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <div class="page">
   <img src="${svgPageH2}" class="page-bg" alt="" />
@@ -805,7 +805,7 @@ export function getReportHTML(data: ReportData): string {
       </div>
     </div>
 
-    <h2>Pourquoi agir en 2026</h2>
+    <h2>Pourquoi agir maintenant</h2>
 
     <p style="margin-bottom:16px;">
       La certification périodique n'est pas une recommandation, c'est une obligation légale.
@@ -819,11 +819,7 @@ export function getReportHTML(data: ReportData): string {
       </li>
       <li>
         <span class="bullet-dot" style="background:${prof.color};"></span>
-        <span>2026 est probablement la dernière année de financement ANDPC</span>
-      </li>
-      <li>
-        <span class="bullet-dot" style="background:${prof.color};"></span>
-        <span>En 2025, les budgets ont été épuisés dès septembre</span>
+        <span>Les budgets ANDPC sont attribués chaque année et sont limités</span>
       </li>
       <li>
         <span class="bullet-dot" style="background:${prof.color};"></span>
